@@ -5,7 +5,7 @@
     "sourceUrl": "https://query.wikidata.org/sparql",
     "license": "CC0-1.0",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "retrievedAt": "2026-12-07T16:37:43.521Z",
+    "retrievedAt": "2026-12-14T21:56:39.250Z",
     "queryHash": "93888cfbaac16dc6",
     "generator": "scripts/seed-fleet.mjs",
     "overrides": "scripts/fleet-overrides.json",
@@ -27,7 +27,7 @@
       "ferry": 48,
       "other": 17
     },
-    "withOperator": 410,
+    "withOperator": 409,
     "withMmsi": 505,
     "withClass": 254,
     "withTonnage": 608,
@@ -699,7 +699,7 @@
     {
       "id": "Q899073",
       "name": "Brasil-class passenger ship",
-      "operator": "University of Virginia",
+      "operator": null,
       "imos": [
         "5050567"
       ],
@@ -15246,8 +15246,8 @@
       "imoValid": true,
       "mmsi": null,
       "name": "SS Brasil",
-      "operator": "University of Virginia",
-      "operatorId": "Q213439",
+      "operator": null,
+      "operatorId": null,
       "shipClass": "Brasil-class passenger ship",
       "shipClassId": "Q899073",
       "builder": "Ingalls Shipbuilding",
@@ -15258,7 +15258,7 @@
       "maxCapacity": 715,
       "status": "retired",
       "category": "ocean",
-      "retirementYear": 2004,
+      "retirementYear": null,
       "formerNames": [],
       "formerOperators": []
     },
