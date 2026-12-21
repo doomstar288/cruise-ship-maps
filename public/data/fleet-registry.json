@@ -5,37 +5,37 @@
     "sourceUrl": "https://query.wikidata.org/sparql",
     "license": "CC0-1.0",
     "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-    "retrievedAt": "2026-12-14T21:56:39.250Z",
+    "retrievedAt": "2026-12-21T12:33:13.998Z",
     "queryHash": "93888cfbaac16dc6",
     "generator": "scripts/seed-fleet.mjs",
     "overrides": "scripts/fleet-overrides.json",
     "note": "Vessel identity and specifications only. Contains no deck-plan geometry. Fields listed in a ship's \"overriddenFields\" were corrected by hand, not sourced."
   },
   "stats": {
-    "ships": 735,
+    "ships": 737,
     "classes": 64,
     "byStatus": {
-      "in_service": 372,
+      "in_service": 374,
       "on_order": 2,
       "retired": 160,
       "unknown": 201
     },
     "byCategory": {
-      "ocean": 583,
+      "ocean": 585,
       "expedition": 32,
       "river": 55,
       "ferry": 48,
       "other": 17
     },
-    "withOperator": 409,
+    "withOperator": 411,
     "withMmsi": 505,
-    "withClass": 254,
+    "withClass": 256,
     "withTonnage": 608,
     "overridden": 160,
     "operatorAmbiguous": 13,
     "missingFromSource": 0,
     "invalidImoChecksums": 3,
-    "unnamed": 2
+    "unnamed": 4
   },
   "classes": [
     {
@@ -532,6 +532,17 @@
       "shipCount": 3
     },
     {
+      "id": "Q82762989",
+      "name": "Infinity-class passenger ship",
+      "operator": "Aurora Expeditions",
+      "imos": [
+        "9834648",
+        "9872327",
+        "9992713"
+      ],
+      "shipCount": 3
+    },
+    {
       "id": "Q42317734",
       "name": "Prima-class cruise ship",
       "operator": "Norwegian Cruise Line",
@@ -729,15 +740,6 @@
       "operator": "Disney Cruise Line",
       "imos": [
         "9808986"
-      ],
-      "shipCount": 1
-    },
-    {
-      "id": "Q82762989",
-      "name": "Infinity-class passenger ship",
-      "operator": null,
-      "imos": [
-        "9834648"
       ],
       "shipCount": 1
     },
@@ -12033,8 +12035,8 @@
       "wikidataId": "Q2286511",
       "imo": "8806747",
       "imoValid": true,
-      "mmsi": "311562000",
-      "name": "Exploris One",
+      "mmsi": "255917286",
+      "name": "Discoverer",
       "operator": null,
       "operatorId": null,
       "shipClass": null,
@@ -17689,6 +17691,28 @@
       "formerOperators": []
     },
     {
+      "wikidataId": "Q142827764",
+      "imo": "9872327",
+      "imoValid": true,
+      "mmsi": null,
+      "name": null,
+      "operator": "Aurora Expeditions",
+      "operatorId": "Q116442989",
+      "shipClass": "Infinity-class passenger ship",
+      "shipClassId": "Q82762989",
+      "builder": "China Merchants Heavy Industry",
+      "grossTonnage": null,
+      "lengthMeters": null,
+      "beamMeters": null,
+      "inServiceYear": 2022,
+      "maxCapacity": null,
+      "status": "in_service",
+      "category": "ocean",
+      "retirementYear": null,
+      "formerNames": [],
+      "formerOperators": []
+    },
+    {
       "wikidataId": "Q98645724",
       "imo": "9878228",
       "imoValid": true,
@@ -17859,6 +17883,28 @@
       "inServiceYear": 2022,
       "maxCapacity": 16,
       "status": "unknown",
+      "category": "ocean",
+      "retirementYear": null,
+      "formerNames": [],
+      "formerOperators": []
+    },
+    {
+      "wikidataId": "Q142830911",
+      "imo": "9992713",
+      "imoValid": true,
+      "mmsi": null,
+      "name": null,
+      "operator": "Aurora Expeditions",
+      "operatorId": "Q116442989",
+      "shipClass": "Infinity-class passenger ship",
+      "shipClassId": "Q82762989",
+      "builder": "China Merchants Heavy Industry",
+      "grossTonnage": null,
+      "lengthMeters": null,
+      "beamMeters": null,
+      "inServiceYear": 2025,
+      "maxCapacity": null,
+      "status": "in_service",
       "category": "ocean",
       "retirementYear": null,
       "formerNames": [],
